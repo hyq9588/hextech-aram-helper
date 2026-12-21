@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>海克斯大乱斗助手 · 极速轻量免登录的国服海斗助手</title>
+  <link rel="icon" type="image/png" href="app_icon.png" />
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --bg-card: rgba(18, 25, 41, 0.78);
+      --bg-card-solid: #121929;
+      --border: rgba(148, 163, 184, 0.18);
+      --border-hi: rgba(56, 189, 248, 0.45);
+      --text: #e2e8f0;
+      --text-strong: #f8fafc;
+      --text-sub: #94a3b8;
+      --accent: #38bdf8;
+      --gold: #facc15;
+      --green: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Microsoft YaHei UI", "PingFang SC", "Segoe UI", system-ui, sans-serif;
+      background: radial-gradient(circle at 20% 0%, rgba(56, 189, 248, 0.14), transparent 45%),
+                  radial-gradient(circle at 80% 10%, rgba(250, 204, 21, 0.10), transparent 42%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+
+    /* 顶部导航 */
+    nav {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(11, 15, 25, 0.82); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 11px; font-weight: 800; font-size: 1.08rem; color: var(--text-strong); }
+    .brand img { width: 32px; height: 32px; border-radius: 8px; }
+    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 0.92rem; color: var(--text-sub); }
+    .nav-links a:hover { color: var(--text-strong); }
+    @media (max-width: 720px) { .nav-links { display: none; } }
+
+    /* Hero */
+    .hero { padding: 72px 0 54px; text-align: center; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 5px 14px; border-radius: 99px; font-size: 0.84rem; font-weight: 600;
+      background: rgba(56, 189, 248, 0.12); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.32);
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.5vw, 3.2rem); font-weight: 900; letter-spacing: -0.5px;
+      color: var(--text-strong); line-height: 1.2; margin-bottom: 18px;
+    }
+    .hero h1 span {
+      background: linear-gradient(90deg, #38bdf8, #facc15);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero-desc {
+      max-width: 680px; margin: 0 auto 32px; font-size: 1.05rem; color: var(--text-sub);
+    }
+    .dl-group { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 9px; padding: 14px 28px;
+      border-radius: 12px; font-size: 1rem; font-weight: 800; color: #09101d;
+      background: linear-gradient(135deg, #38bdf8 0%, #60a5fa 100%);
+      box-shadow: 0 10px 30px rgba(56, 189, 248, 0.34); transition: transform .15s, box-shadow .15s;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 36px rgba(56, 189, 248, 0.48); }
+    .btn-secondary {
+      display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px;
+      border-radius: 12px; font-size: 0.96rem; font-weight: 700; color: var(--text-strong);
+      background: var(--bg-card); border: 1px solid var(--border); transition: .15s;
+    }
+    .btn-secondary:hover { border-color: var(--border-hi); background: rgba(30, 41, 59, 0.85); }
+    .dl-meta {
+      margin-top: 14px; font-size: 0.84rem; color: var(--text-sub);
+      display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap;
+    }
+    .dl-meta a { color: #7dd3fc; text-decoration: underline; text-underline-offset: 3px; }
+
+    /* 指标条 */
+    .metrics {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px;
+      margin: 24px 0 56px;
+    }
+    @media (max-width: 780px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
+    .metric-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 18px; text-align: center;
+    }
+    .metric-num { font-size: 1.55rem; font-weight: 900; color: var(--text-strong); }
+    .metric-num.gold { color: var(--gold); }
+    .metric-num.green { color: var(--green); }
+    .metric-num.blue { color: var(--accent); }
+    .metric-label { font-size: 0.84rem; color: var(--text-sub); margin-top: 4px; }
+
+    /* 区块标题 */
+    section { padding: 36px 0; }
+    .sec-title { font-size: 1.55rem; font-weight: 800; color: var(--text-strong); margin-bottom: 8px; text-align: center; }
+    .sec-sub { font-size: 0.95rem; color: var(--text-sub); text-align: center; margin-bottom: 30px; }
+
+    /* 功能卡片 */
+    .feat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    @media (max-width: 780px) { .feat-grid { grid-template-columns: 1fr; } }
+    .feat-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px;
+      padding: 24px; transition: border-color .16s;
+    }
+    .feat-card:hover { border-color: var(--border-hi); }
+    .feat-ico {
+      width: 42px; height: 42px; border-radius: 11px; display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem; margin-bottom: 14px;
+      background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+    .feat-card h3 { font-size: 1.1rem; font-weight: 800; color: var(--text-strong); margin-bottom: 8px; }
+    .feat-card p { font-size: 0.92rem; color: var(--text-sub); }
+
+    /* FAQ & 性能 */
+    .faq-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    @media (max-width: 780px) { .faq-grid { grid-template-columns: 1fr; } }
+    .faq-item {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px;
+    }
+    .faq-item h4 { font-size: 1rem; font-weight: 700; color: var(--text-strong); margin-bottom: 8px; }
+    .faq-item p { font-size: 0.88rem; color: var(--text-sub); }
+
+    /* 页脚 */
+    footer {
+      margin-top: 48px; padding: 34px 0 42px;
+      border-top: 1px solid var(--border); font-size: 0.84rem; color: var(--text-sub);
+    }
+    .foot-links { display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 14px; }
+    .foot-links a { color: #7dd3fc; }
+    .foot-links a:hover { text-decoration: underline; }
+    .legal { font-size: 0.78rem; color: #64748b; line-height: 1.75; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img src="app_icon.png" alt="Logo" onerror="this.style.display='none'" />
+        <span>海克斯大乱斗助手</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">核心功能</a>
+        <a href="#perf">性能与安全</a>
+        <a href="#faq">常见问题</a>
+        <a href="https://github.com/hyq9588/hextech-aram-helper/issues" target="_blank">反馈与建议</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="hero">
+      <div class="pill" id="ver-pill">✨ 最新版本 v1.0.0 · 支持 Windows 10 / 11 (64位) · 永久免费</div>
+      <h1>专为国服打造的<span>海克斯大乱斗助手</span></h1>
+      <p class="hero-desc">
+        Rust 原生轻量客户端，零内存读写、零 DLL 注入、免登录。局内全自动海克斯推荐、按住 Tab 同步高清出装指南、实时 10 人战绩与 173 位英雄胜率图鉴，老电脑也丝滑不掉帧。
+      </p>
+      <div class="dl-group">
+        <a id="btn-dl-setup" class="btn-primary" href="https://ghfast.top/https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.0.0/HextechAramHelper_Setup_v1.0.0.exe" target="_blank">
+          ⬇️ 下载 Windows 安装版 (<span id="setup-ver">v1.0.0</span>)
+        </a>
+        <a id="btn-dl-zip" class="btn-secondary" href="https://ghfast.top/https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.0.0/HextechAramHelper_Portable_v1.0.0.zip" target="_blank">
+          📦 绿色免安装版 (ZIP)
+        </a>
+      </div>
+      <div class="dl-meta">
+        <span>安装包仅约 <b>4.4 MB</b></span>
+        <span>内置国内镜像一键自动升级</span>
+        <a id="btn-dl-origin" href="https://github.com/hyq9588/hextech-aram-helper/releases" target="_blank">前往 GitHub Releases 查看全部版本</a>
+      </div>
+      <div style="max-width:740px;margin:18px auto 0;padding:10px 16px;border-radius:10px;background:rgba(250,204,21,0.10);border:1px solid rgba(250,204,21,0.34);font-size:0.88rem;color:#fde68a">
+        🎮 <b>使用前必看</b>：请将《英雄联盟》局内画面设为 <b>无边框模式</b>（游戏内按 ESC → 视频 → 窗口模式 → 无边框），否则局内海克斯推荐徽章与 Tab 悬浮窗无法显示在游戏画面上方。
+      </div>
+    </div>
+
+    <div class="metrics">
+      <div class="metric-card">
+        <div class="metric-num blue">4.4 MB</div>
+        <div class="metric-label">极简原生体积 · 无需额外运行库</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-num green">&lt; 0.5% CPU</div>
+        <div class="metric-label">后台托盘零轮询 · 游戏 0 掉帧</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-num gold">173 英雄</div>
+        <div class="metric-label">同步 AramHex 3800万+ 对局大数据</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-num">100% 免费</div>
+        <div class="metric-label">零广告 · 免登录 · 默认纯只读</div>
+      </div>
+    </div>
+
+    <section id="features">
+      <h2 class="sec-title">核心功能一览</h2>
+      <p class="sec-sub">从选人、加载到局内选海克斯与出装，一站式轻量辅助</p>
+      <div class="feat-grid">
+        <div class="feat-card">
+          <div class="feat-ico">✨</div>
+          <h3>全自动海克斯三选一 / 四选一识别</h3>
+          <p>基于 Windows 原生 OCR + 描述文本双层兜底，自适应 1080p / 2K / 4K / 带鱼屏；自动弹出带思考猫猫贴纸的 S+/S/A/B 评级、胜率增幅、流派联动与专属联动装备。</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-ico">🛡️</div>
+          <h3>Tab 联动高清穿透悬浮窗（自动随海克斯换出装）</h3>
+          <p>100% 物理鼠标穿透、绝不误触；按住 Tab 查战绩时右上角同步弹出棱彩/黄金/白银各 TOP 6 海克斯与有序三件套，并自动追踪你本局已选的海克斯动态推荐质变出装。</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-ico">⚔️</div>
+          <h3>极速 10 人实时战绩 & 本地查分</h3>
+          <p>进选人/加载毫秒级自动拉取双方战绩、精确开黑车队、连胜连败与上/中/下等马评级；点击任意战绩展开 10 人完整结算面板（含伤害转化率与全图标中文悬停详情）。</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-ico">🏆</div>
+          <h3>内置 173 位英雄完整图鉴</h3>
+          <p>无需打开网页、无需登录，内置全英雄胜率榜、前 3 套有序三件套、命运之武器、召唤师技能及全海克斯/装备胜率筛选表，支持全体 / 娱乐 / 中分 / 高分一键切换。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="perf">
+      <h2 class="sec-title">低配电脑会卡顿吗？</h2>
+      <p class="sec-sub">专为长期后台挂机与团战零掉帧深度优化</p>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h4>⚡ Rust 原生引擎，拒绝 Electron 内存黑洞</h4>
+          <p>相比动辄占用 400~800 MB 内存的 Electron 软件，本助手核心由 Rust 编写、复用系统自带 WebView2；窗口关闭缩回托盘后界面轮询自动挂起（0 CPU），仅保留极轻量的后台监听。</p>
+        </div>
+        <div class="faq-item">
+          <h4>🎮 切出游戏自动暂停截屏，绝不拖慢 FPS</h4>
+          <p>局内仅在 LOL 前台运行时每隔 0.4 秒截取 3~4 条极小的标题像素条做亮度粗筛（&lt;1 毫秒），未弹出海克斯卡片时根本不触发 OCR，核显轻薄本也能稳稳保持原有帧率。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2 class="sec-title">常见安装与使用问题</h2>
+      <p class="sec-sub">首次使用花 30 秒了解，一路畅玩</p>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h4>1. 为什么游戏里看不到海克斯徽章或 Tab 悬浮窗？</h4>
+          <p>请务必将《英雄联盟》局内画面设置为 <b>「无边框模式」</b>（进入游戏后按 <b>ESC → 视频 → 窗口模式 → 无边框</b>）。若设为「全屏」模式，Windows 独占全屏会遮挡所有桌面悬浮层。</p>
+        </div>
+        <div class="faq-item">
+          <h4>2. 首次打开弹出「Windows 已保护你的电脑」怎么办？</h4>
+          <p>由于本工具为个人免费开发，未购买商业代码签名证书，Windows SmartScreen 首次拦截属正常现象。点击弹窗里的 <b>「更多信息」→「仍要运行」</b> 即可正常安装和运行。</p>
+        </div>
+        <div class="faq-item">
+          <h4>3. 为什么打开时会申请管理员权限？</h4>
+          <p>国服《英雄联盟》客户端需要管理员权限才能只读获取本机大厅 LCU 连接端口，否则无法在选人/加载时拉取实时战绩。程序已内置自动提权声明，双击点「是」即可。</p>
+        </div>
+        <div class="faq-item">
+          <h4>4. 以后出新版本需要重新来网页下载吗？</h4>
+          <p>不需要！软件内置自动检查更新（含国内加速镜像），每次发布新版本时软件顶部会直接提示「发现新版本 · 点击升级」，一键静默升级并自动重启；反馈 Bug 也可在软件左侧「♥ 关于与支持」一键直发邮箱（<b>2522001006@qq.com</b>）。</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="foot-links">
+        <a href="https://github.com/hyq9588/hextech-aram-helper" target="_blank">GitHub 仓库</a>
+        <a href="https://github.com/hyq9588/hextech-aram-helper/releases" target="_blank">历史版本下载</a>
+        <a href="https://github.com/hyq9588/hextech-aram-helper/issues" target="_blank">提交 Bug / 建议</a>
+        <a href="https://github.com/czgreat/aramhex-data" target="_blank">数据来源：AramHex (CC BY-NC 4.0)</a>
+        <a href="mailto:2522001006@qq.com">联系作者：2522001006@qq.com</a>
+      </div>
+      <div class="legal">
+        开源数据致谢：英雄胜率、海克斯强化与出装统计数据源自开源数据集 czgreat/aramhex-data (AramHex)，遵循 CC BY-NC 4.0（署名-非商业性使用 4.0）许可协议；游戏图标与词库源自本地客户端资源与 CommunityDragon。<br/>
+        免责声明：「海克斯大乱斗助手」是一款完全免费、非商业性质的第三方社区工具，未经 Riot Games 或腾讯认可，也不代表其观点或意见。《英雄联盟》(League of Legends) 与 Riot Games 为 Riot Games, Inc. 的商标或注册商标。
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // 自动读取最新版本：优先读同源 latest_release.json（国内无梯子秒开），再用 GitHub API 自动对齐最新版本
+    (async function loadLatestRelease() {
+      function applyRelease(ver, setupUrl, zipUrl) {
+        if (ver) {
+          const v = ver.startsWith("v") ? ver : ("v" + ver);
+          document.getElementById("ver-pill").textContent = `✨ 最新版本 ${v} · 支持 Windows 10 / 11 (64位) · 永久免费`;
+          document.getElementById("setup-ver").textContent = v;
+        }
+        if (setupUrl) {
+          document.getElementById("btn-dl-setup").href = "https://ghfast.top/" + setupUrl;
+          document.getElementById("btn-dl-origin").href = setupUrl;
+          document.getElementById("btn-dl-origin").textContent = `GitHub 官方原链下载 (${ver || "最新"})`;
+        }
+        if (zipUrl) {
+          document.getElementById("btn-dl-zip").href = "https://ghfast.top/" + zipUrl;
+        }
+      }
+      try {
+        const localRes = await fetch("./latest_release.json?t=" + Date.now());
+        if (localRes.ok) {
+          const j = await localRes.json();
+          applyRelease(j.tag_name || j.version, j.download_url, j.zip_url);
+        }
+      } catch (_) {}
+      try {
+        const res = await fetch("https://api.github.com/repos/hyq9588/hextech-aram-helper/releases/latest");
+        if (!res.ok) return;
+        const rel = await res.json();
+        const ver = rel.tag_name || "v1.0.0";
+        const assets = rel.assets || [];
+        const setupAsset = assets.find(a => /setup.*\.exe$/i.test(a.name || "")) || assets.find(a => /\.exe$/i.test(a.name || ""));
+        const zipAsset = assets.find(a => /\.zip$/i.test(a.name || ""));
+        applyRelease(
+          ver,
+          setupAsset && setupAsset.browser_download_url,
+          zipAsset && zipAsset.browser_download_url
+        );
+      } catch (_) {}
+    })();
+  </script>
+</body>
+</html>
