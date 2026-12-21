@@ -168,10 +168,10 @@
         Rust 原生轻量客户端，零内存读写、零 DLL 注入、免登录。局内全自动海克斯推荐、按住 Tab 同步高清出装指南、实时 10 人战绩与 173 位英雄胜率图鉴，老电脑也丝滑不掉帧。
       </p>
       <div class="dl-group">
-        <a id="btn-dl-setup" class="btn-primary" href="https://gh-proxy.com/https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.0.0/HextechAramHelper_Setup_v1.0.0.exe" target="_blank">
-          ⬇️ 下载 Windows 安装版 (<span id="setup-ver">v1.0.0</span>)
+        <a id="btn-dl-setup" class="btn-primary" href="./dl/HextechAramHelper_Setup_v1.0.0.exe" download>
+          ⬇️ 高速下载 Windows 安装版 (<span id="setup-ver">v1.0.0</span>)
         </a>
-        <a id="btn-dl-zip" class="btn-secondary" href="https://gh-proxy.com/https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.0.0/HextechAramHelper_Portable_v1.0.0.zip" target="_blank">
+        <a id="btn-dl-zip" class="btn-secondary" href="./dl/HextechAramHelper_Portable_v1.0.0.zip" download>
           📦 绿色免安装版 (ZIP)
         </a>
       </div>
@@ -285,43 +285,46 @@
   </main>
 
   <script>
-    // 自动读取最新版本：优先读同源 latest_release.json（国内无梯子秒开），再用 GitHub API 自动对齐最新版本
+    // 优先使用同源 CDN 直链（GitHub Pages Fastly / 腾讯云 EdgeOne 高速满速直下，不经过拥堵中转站）
     (async function loadLatestRelease() {
-      function applyRelease(ver, setupUrl, zipUrl) {
-        if (ver) {
-          const v = ver.startsWith("v") ? ver : ("v" + ver);
-          document.getElementById("ver-pill").textContent = `✨ 最新版本 ${v} · 支持 Windows 10 / 11 (64位) · 永久免费`;
-          document.getElementById("setup-ver").textContent = v;
-        }
-        if (setupUrl) {
-          document.getElementById("btn-dl-setup").href = "https://gh-proxy.com/" + setupUrl;
-          document.getElementById("btn-dl-origin").href = setupUrl;
-          document.getElementById("btn-dl-origin").textContent = `GitHub 官方原链下载 (${ver || "最新"})`;
-        }
-        if (zipUrl) {
-          document.getElementById("btn-dl-zip").href = "https://gh-proxy.com/" + zipUrl;
-        }
-      }
+      let localVer = "v1.0.0";
       try {
         const localRes = await fetch("./latest_release.json?t=" + Date.now());
         if (localRes.ok) {
           const j = await localRes.json();
-          applyRelease(j.tag_name || j.version, j.download_url, j.zip_url);
+          const ver = j.tag_name || (j.version ? "v" + j.version : "v1.0.0");
+          localVer = ver;
+          document.getElementById("ver-pill").textContent = `✨ 最新版本 ${ver} · 支持 Windows 10 / 11 (64位) · 永久免费`;
+          document.getElementById("setup-ver").textContent = ver;
+          if (j.direct_setup_url) document.getElementById("btn-dl-setup").href = j.direct_setup_url;
+          if (j.direct_zip_url) document.getElementById("btn-dl-zip").href = j.direct_zip_url;
+          if (j.github_setup_url) {
+            document.getElementById("btn-dl-origin").href = j.github_setup_url;
+            document.getElementById("btn-dl-origin").textContent = `GitHub 官方备用下载 (${ver})`;
+          }
         }
       } catch (_) {}
+      // 若未来 GitHub Releases 发布了比本页更新的版本，自动提示并指向新版
       try {
         const res = await fetch("https://api.github.com/repos/hyq9588/hextech-aram-helper/releases/latest");
         if (!res.ok) return;
         const rel = await res.json();
-        const ver = rel.tag_name || "v1.0.0";
-        const assets = rel.assets || [];
-        const setupAsset = assets.find(a => /setup.*\.exe$/i.test(a.name || "")) || assets.find(a => /\.exe$/i.test(a.name || ""));
-        const zipAsset = assets.find(a => /\.zip$/i.test(a.name || ""));
-        applyRelease(
-          ver,
-          setupAsset && setupAsset.browser_download_url,
-          zipAsset && zipAsset.browser_download_url
-        );
+        const ver = rel.tag_name || "";
+        if (ver && ver !== localVer) {
+          const assets = rel.assets || [];
+          const setupAsset = assets.find(a => /setup.*\.exe$/i.test(a.name || "")) || assets.find(a => /\.exe$/i.test(a.name || ""));
+          const zipAsset = assets.find(a => /\.zip$/i.test(a.name || ""));
+          document.getElementById("ver-pill").textContent = `✨ 最新版本 ${ver} · 支持 Windows 10 / 11 (64位) · 永久免费`;
+          document.getElementById("setup-ver").textContent = ver;
+          if (setupAsset && setupAsset.browser_download_url) {
+            document.getElementById("btn-dl-setup").href = setupAsset.browser_download_url;
+            document.getElementById("btn-dl-origin").href = setupAsset.browser_download_url;
+            document.getElementById("btn-dl-origin").textContent = `GitHub 官方备用下载 (${ver})`;
+          }
+          if (zipAsset && zipAsset.browser_download_url) {
+            document.getElementById("btn-dl-zip").href = zipAsset.browser_download_url;
+          }
+        }
       } catch (_) {}
     })();
   </script>
