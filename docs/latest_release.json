@@ -1,11 +1,11 @@
 {
-  "tag_name": "v1.0.0",
-  "version": "1.0.0",
-  "body": "海克斯大乱斗助手 v1.0.0 正式发布：\n- 全自动海克斯三选一/四选一识别（带思考猫猫徽章）\n- Tab 联动高清鼠标穿透悬浮窗 + 已选海克斯动态联动出装\n- 极速 10 人实时战绩、本地查分与伤害转化率\n- 内置 173 位英雄胜率榜与出装/海克斯完整图鉴\n- 内置高速 CDN 一键自动更新",
-  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.0.0",
-  "download_url": "https://hyq9588.github.io/hextech-aram-helper/dl/HextechAramHelper_Setup_v1.0.0.exe",
-  "zip_url": "https://hyq9588.github.io/hextech-aram-helper/dl/HextechAramHelper_Portable_v1.0.0.zip",
-  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.0.0.exe",
-  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.0.0.zip",
-  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.0.0/HextechAramHelper_Setup_v1.0.0.exe"
+  "tag_name": "v1.0.1",
+  "version": "1.0.1",
+  "body": "海克斯大乱斗助手 v1.0.1 体验大优化：\n- 修复 1080p 与高缩放笔记本下 Tab 悬浮窗偏大遮挡敌方装备问题（按物理宽度自适应，并新增 紧凑/自动/偏大 三档尺寸微调）\n- 修复选完海克斯后打开商店时推荐条延迟消失问题（改为秒隐）\n- 修复「大力」等 2 字短海克斯偶发误识别为长描述海克斯（如「亮出你的剑」）\n- 修复对局结束回到待机时实时对局残留旧战绩问题\n- 优化实时对局 10 人排版间距，一屏显示更完整",
+  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.0.1",
+  "download_url": "https://hyq9588.github.io/hextech-aram-helper/dl/HextechAramHelper_Setup_v1.0.1.exe",
+  "zip_url": "https://hyq9588.github.io/hextech-aram-helper/dl/HextechAramHelper_Portable_v1.0.1.zip",
+  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.0.1.exe",
+  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.0.1.zip",
+  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.0.1/HextechAramHelper_Setup_v1.0.1.exe"
 }
