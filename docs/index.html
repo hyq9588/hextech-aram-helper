@@ -3,9 +3,42 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="MVI35Nu5GNmf0y6_VgIpZLupJJNnNtEKwYNclTVZCaI" />
   <title>海克斯大乱斗助手 — 专为国服打造的 Rust 轻量客户端</title>
   <meta name="description" content="专为国服《英雄联盟》海克斯大乱斗打造的 Rust 原生轻量助手：零内存读写、零注入、免登录，全自动海克斯识别、Tab 穿透出装窗、Akari 风格玩家主页与 173 位英雄大数据图鉴。" />
+  <meta name="keywords" content="海克斯大乱斗助手,海克斯大乱斗,英雄联盟大乱斗助手,LOL大乱斗助手,海克斯大乱斗出装,海克斯强化推荐,SGP战绩查询,大乱斗战绩助手,ARAM Mayhem,Hextech ARAM Helper" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://hextech-aram.top/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="海克斯大乱斗助手" />
+  <meta property="og:title" content="海克斯大乱斗助手 — 专为国服打造的 Rust 轻量客户端" />
+  <meta property="og:description" content="零内存读写、零注入、免登录。全自动海克斯三选一识别、Tab 穿透出装窗、SGP 跨区战绩查分与 0.1 秒备战席快选。" />
+  <meta property="og:url" content="https://hextech-aram.top/" />
+  <meta property="og:image" content="https://hextech-aram.top/shots/shot_match.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="海克斯大乱斗助手 — 专为国服打造的 Rust 轻量客户端" />
+  <meta name="twitter:description" content="专为国服《英雄联盟》海克斯大乱斗打造的 Rust 原生轻量助手，免登录、零内存读写。" />
+  <meta name="twitter:image" content="https://hextech-aram.top/shots/shot_match.jpg" />
   <link rel="icon" type="image/png" href="app_icon.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "海克斯大乱斗助手",
+    "alternateName": "Hextech ARAM Helper",
+    "operatingSystem": "Windows 10, Windows 11",
+    "applicationCategory": "GameApplication",
+    "softwareVersion": "1.1.3",
+    "url": "https://hextech-aram.top/",
+    "downloadUrl": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.3.exe",
+    "description": "专为国服《英雄联盟》海克斯大乱斗打造的 Rust 原生轻量桌面助手：全自动海克斯三选一识别、Tab 穿透出装窗、SGP 跨区战绩查分与 0.1 秒备战席快选（免登录、零内存读写）。",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "CNY"
+    }
+  }
+  </script>
   <style>
     :root {
       --bg: #ffffff;
@@ -1073,7 +1106,7 @@
         const res = await fetch("./latest_release.json?t=" + Date.now());
         if (!res.ok) return;
         const j = await res.json();
-        const ver = j.tag_name || (j.version ? "v" + j.version : "v1.1.2");
+        const ver = j.tag_name || (j.version ? "v" + j.version : "v1.1.3");
         const pill = document.getElementById("ver-pill");
         if (pill) pill.innerHTML = `<span class="eyebrow-dot"></span><span>最新版本 ${ver} · Windows 10 / 11 (64位) · 永久免费</span>`;
         const sv = document.getElementById("setup-ver");
