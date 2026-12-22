@@ -544,6 +544,45 @@
     }
     .ocr-title { font-size: 13px; font-weight: 700; color: #f8fafc; }
     .ocr-sub { font-size: 11px; color: #94a3b8; margin-top: 3px; }
+    .hud-preview {
+      margin-top: 20px;
+      padding: 13px 14px;
+      border-radius: 14px;
+      background: linear-gradient(160deg, #0f172a, #111827);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+      font-size: 11px;
+      color: #e2e8f0;
+    }
+    .hud-p-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-bottom: 8px; margin-bottom: 8px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .hud-p-tag {
+      padding: 2px 7px; border-radius: 5px; font-size: 10px; font-weight: 700;
+      background: rgba(56,189,248,0.16); color: #7dd3fc; border: 1px solid rgba(56,189,248,0.3);
+    }
+    .hud-p-sec { margin-bottom: 8px; }
+    .hud-p-sec:last-child { margin-bottom: 0; }
+    .hud-p-st { font-size: 10.5px; font-weight: 700; color: #c084fc; margin-bottom: 5px; display: flex; justify-content: space-between; }
+    .hud-p-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+    .hud-p-chip {
+      padding: 2px 7px; border-radius: 5px; font-size: 10px; font-weight: 600;
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); color: #f1f5f9;
+    }
+    .hud-p-chip.pris { border-color: rgba(192,132,252,0.55); background: rgba(168,85,247,0.16); color: #e9d5ff; }
+    .hud-p-chip.gold { border-color: rgba(251,191,36,0.5); background: rgba(245,158,11,0.14); color: #fde68a; }
+    .hud-p-row {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 5px 8px; border-radius: 7px; margin-bottom: 4px;
+      background: rgba(16,185,129,0.12); border: 1px solid rgba(16,185,129,0.32);
+      font-size: 10.5px; font-weight: 600; color: #f8fafc;
+    }
+    .hud-p-row.sub {
+      background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.1); color: #cbd5e1;
+      margin-bottom: 0;
+    }
     .bento-pills {
       display: flex;
       flex-wrap: wrap;
@@ -827,8 +866,32 @@
             <div class="bento-kicker">局内出装指南</div>
             <h3>按住 Tab，同步弹出高清穿透出装窗</h3>
             <p>100% 物理鼠标穿透、绝不误触。同步显示棱彩 / 黄金 / 白银 TOP 6 海克斯、有序三件套与主流后续装，并自动追踪已选海克斯推荐质变装。</p>
-            <div class="bento-media">
-              <img src="shots/bento_builds.jpg" alt="有序三件套与命运之武器实拍" />
+            <div class="hud-preview">
+              <div class="hud-p-head">
+                <span style="font-weight:800;font-size:12px;color:#fff">⚡ 琪亚娜 · AramHex 大数据</span>
+                <span class="hud-p-tag">按住 Tab 显隐 · Alt+Z 固定</span>
+              </div>
+              <div class="hud-p-sec">
+                <div class="hud-p-st"><span>⚡ 已选海克斯联动出装</span><span style="color:#94a3b8;font-weight:500">自动追踪</span></div>
+                <div class="hud-p-row" style="background:rgba(168,85,247,0.16);border-color:rgba(192,132,252,0.4)">
+                  <span>升级：收集者 <b style="color:#fbbf24">升级必出</b></span>
+                  <span style="color:#e9d5ff">收集者 / 无尽 / 多米尼克</span>
+                </div>
+              </div>
+              <div class="hud-p-sec">
+                <div class="hud-p-st" style="color:#7dd3fc"><span>✨ 优先海克斯推荐</span><span style="color:#94a3b8;font-weight:500">按品阶 TOP 6</span></div>
+                <div class="hud-p-chips">
+                  <span class="hud-p-chip pris">棱彩 · 回归基本功</span>
+                  <span class="hud-p-chip pris">棱彩 · 超负荷</span>
+                  <span class="hud-p-chip gold">黄金 · 命运之武器</span>
+                  <span class="hud-p-chip gold">黄金 · 狂徒豪气</span>
+                </div>
+              </div>
+              <div class="hud-p-sec">
+                <div class="hud-p-st" style="color:#34d399"><span>🛡️ 三件套出装顺序</span><span style="color:#94a3b8;font-weight:500">核心传说装</span></div>
+                <div class="hud-p-row"><span>1 狂妄 → 2 电震涡流剑 → 3 无穷饥渴</span><span style="color:#34d399;font-weight:800">58.4%</span></div>
+                <div class="hud-p-row sub"><span>死亡之舞 / 赛瑞尔达 / 多米尼克</span><span style="color:#94a3b8">后续可选</span></div>
+              </div>
             </div>
           </div>
           <div class="bento-pills">
