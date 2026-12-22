@@ -1,11 +1,11 @@
 {
-  "tag_name": "v1.0.1",
-  "version": "1.0.1",
-  "body": "海克斯大乱斗助手 v1.0.1 体验大优化：\n- 修复 1080p 与高缩放笔记本下 Tab 悬浮窗偏大遮挡敌方装备问题（按物理宽度自适应，并新增 紧凑/自动/偏大 三档尺寸微调）\n- 修复选完海克斯后打开商店时推荐条延迟消失问题（改为秒隐）\n- 修复「大力」等 2 字短海克斯偶发误识别为长描述海克斯（如「亮出你的剑」）\n- 修复对局结束回到待机时实时对局残留旧战绩问题\n- 优化实时对局 10 人排版间距，一屏显示更完整",
-  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.0.1",
-  "download_url": "https://hyq9588.github.io/hextech-aram-helper/dl/HextechAramHelper_Setup_v1.0.1.exe",
-  "zip_url": "https://hyq9588.github.io/hextech-aram-helper/dl/HextechAramHelper_Portable_v1.0.1.zip",
-  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.0.1.exe",
-  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.0.1.zip",
-  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.0.1/HextechAramHelper_Setup_v1.0.1.exe"
+  "tag_name": "v1.1.0",
+  "version": "1.1.0",
+  "body": "海克斯大乱斗助手 v1.1.0 重磅大更新：\n- 新增 Akari 风格完整玩家主页（单双/灵活排位、英雄熟练度、最近队友与对手、彩色高光成就标记、悬停 7 维 SVG 雷达图、顶部多标签随时关闭）\n- 打通真 SGP 跨区战绩通道，全站穿透国服「生涯隐藏」，并新增全站玩家 ID 一键复制按钮\n- 升级 5 档防混子马牌（绝世好马/上等马/中等马/下等马/下下等马）与图标，严格过滤人机与重开局\n- 选人备战席快选提速至 0.1 秒秒弹（3 选 1 阶段即锁死选人态），换人即时同步\n- 局内海克斯弹窗与频繁按 Tab 键丝滑联动，不再卡顿残留\n- 修复 173 位英雄「后续可选」出装，过滤偏门海克斯装与早期叠层装\n- 新增启动窗口工作区智能居中（完美适配 1080P 125%/150% 笔记本）与 4 种字体/6 档字号调节\n- 正式启用独立域名 https://hextech-aram.top/，支持国内高速免密直下与软件内一键秒更",
+  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.0",
+  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.0.exe",
+  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.0.zip",
+  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.0.exe",
+  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.0.zip",
+  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.0/HextechAramHelper_Setup_v1.1.0.exe"
 }
