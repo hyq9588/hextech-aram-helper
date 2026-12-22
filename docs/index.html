@@ -502,48 +502,66 @@
       height: auto;
     }
     .bento-ocr-demo {
-      margin-top: 22px;
-      padding: 16px;
+      margin-top: 20px;
+      padding: 22px 16px 16px;
       border-radius: 16px;
-      background: linear-gradient(145deg, #12151f, #1b2234);
-      border: 1px solid rgba(255,255,255,0.08);
+      background: radial-gradient(ellipse at 50% 0%, rgba(56,189,248,0.14), transparent 70%), linear-gradient(155deg, #0d1322, #161e31);
+      border: 1px solid rgba(56,189,248,0.22);
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
+      gap: 12px;
       color: #fff;
     }
+    .ocr-col { display: flex; flex-direction: column; gap: 8px; }
     .ocr-badge {
       position: relative;
-      background: rgba(255,255,255,0.06);
-      border: 1px solid rgba(255,255,255,0.12);
-      border-radius: 12px;
-      padding: 12px 10px 10px;
+      background: rgba(15,23,42,0.92);
+      border: 1.5px solid rgba(148,163,184,0.32);
+      border-radius: 10px;
+      padding: 10px 8px 8px;
       text-align: center;
     }
     .ocr-badge.best {
-      background: linear-gradient(160deg, rgba(245,158,11,0.22), rgba(251,191,36,0.06));
-      border-color: rgba(251,191,36,0.55);
-      box-shadow: 0 6px 20px rgba(245,158,11,0.18);
+      background: linear-gradient(160deg, rgba(245,158,11,0.26), rgba(15,23,42,0.95));
+      border-color: #fbbf24;
+      box-shadow: 0 6px 20px rgba(245,158,11,0.22);
     }
     .ocr-cat {
       position: absolute;
-      top: -18px;
-      right: 6px;
-      width: 38px;
-      height: 38px;
+      top: -20px;
+      right: 4px;
+      width: 40px;
+      height: 40px;
       object-fit: contain;
-      filter: drop-shadow(0 3px 6px rgba(0,0,0,0.45));
+      filter: drop-shadow(0 3px 6px rgba(0,0,0,0.5));
     }
     .ocr-grade {
       display: inline-block;
       padding: 2px 9px;
       border-radius: 980px;
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 800;
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
-    .ocr-title { font-size: 13px; font-weight: 700; color: #f8fafc; }
-    .ocr-sub { font-size: 11px; color: #94a3b8; margin-top: 3px; }
+    .ocr-title { font-size: 12.5px; font-weight: 700; color: #f8fafc; }
+    .ocr-sub { font-size: 10.5px; color: #94a3b8; margin-top: 2px; }
+    .ocr-ingame-card {
+      flex: 1;
+      border-radius: 10px;
+      padding: 14px 10px;
+      background: linear-gradient(180deg, rgba(30,41,59,0.75), rgba(15,23,42,0.92));
+      border: 1px solid rgba(255,255,255,0.09);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 6px;
+      min-height: 118px;
+    }
+    .ocr-ingame-card.pris { border-color: rgba(192,132,252,0.45); background: linear-gradient(180deg, rgba(88,28,135,0.34), rgba(15,23,42,0.94)); }
+    .ocr-ig-tier { font-size: 10px; font-weight: 700; color: #c084fc; letter-spacing: 0.04em; }
+    .ocr-ig-name { font-size: 13px; font-weight: 800; color: #f8fafc; }
+    .ocr-ig-desc { font-size: 10.5px; color: #94a3b8; line-height: 1.45; }
     .hud-preview {
       margin-top: 20px;
       padding: 13px 14px;
@@ -834,30 +852,51 @@
           <div>
             <div class="bento-kicker">AI 视觉辅助</div>
             <h3>全自动海克斯三选一 / 四选一识别</h3>
-            <p>基于 Windows 原生 OCR 与描述文本双层兜底，自适应 1080P、2K、4K 与带鱼屏。选卡瞬间弹出带思考猫猫贴纸的 S+ / S / A / B 评级与胜率增幅，与局内按 Tab 键丝滑协同，选完即秒隐。</p>
+            <p>基于 Windows 原生 OCR 与描述文本双层兜底，自适应 1080P、2K、4K 与带鱼屏。选卡瞬间在对应海克斯上方弹出 S+ / S / A / B 评级与胜率增幅（最高分首选自动附带思考猫猫贴纸），选完 0.06 秒即刻隐藏。</p>
             <div class="bento-ocr-demo">
-              <div class="ocr-badge best">
-                <img class="ocr-cat" src="shots/yuumi_cat.png" alt="思考猫猫" />
-                <div class="ocr-grade" style="background:#fbbf24;color:#111827">S+ · 94分</div>
-                <div class="ocr-title">珠光护手</div>
-                <div class="ocr-sub" style="color:#34d399">胜率 +5.8% · 首选推荐</div>
+              <div class="ocr-col">
+                <div class="ocr-badge best">
+                  <img class="ocr-cat" src="shots/yuumi_cat.png" alt="思考猫猫" />
+                  <div class="ocr-grade" style="background:#fbbf24;color:#111827">S+ · 94分</div>
+                  <div class="ocr-title">珠光护手</div>
+                  <div class="ocr-sub" style="color:#34d399">胜率 +5.8% · 强烈推荐</div>
+                </div>
+                <div class="ocr-ingame-card pris">
+                  <div class="ocr-ig-tier">棱彩海克斯</div>
+                  <div class="ocr-ig-name">珠光护手</div>
+                  <div class="ocr-ig-desc">技能可以暴击，大幅提升爆发与收割能力</div>
+                </div>
               </div>
-              <div class="ocr-badge">
-                <div class="ocr-grade" style="background:#34d399;color:#052e16">S · 86分</div>
-                <div class="ocr-title">回归基本功</div>
-                <div class="ocr-sub">胜率 +3.1% · 极速流</div>
+              <div class="ocr-col">
+                <div class="ocr-badge">
+                  <div class="ocr-grade" style="background:#34d399;color:#052e16">S · 86分</div>
+                  <div class="ocr-title">回归基本功</div>
+                  <div class="ocr-sub">胜率 +3.1% · 极速流</div>
+                </div>
+                <div class="ocr-ingame-card pris">
+                  <div class="ocr-ig-tier">棱彩海克斯</div>
+                  <div class="ocr-ig-name">回归基本功</div>
+                  <div class="ocr-ig-desc">基础技能获得高额技能急速与伤害加成</div>
+                </div>
               </div>
-              <div class="ocr-badge">
-                <div class="ocr-grade" style="background:#64748b;color:#f8fafc">B · 64分</div>
-                <div class="ocr-title">踢踏舞</div>
-                <div class="ocr-sub">胜率 -1.2% · 建议刷新</div>
+              <div class="ocr-col">
+                <div class="ocr-badge">
+                  <div class="ocr-grade" style="background:#64748b;color:#f8fafc">B · 64分</div>
+                  <div class="ocr-title">踢踏舞</div>
+                  <div class="ocr-sub">胜率 -1.2% · 建议刷新</div>
+                </div>
+                <div class="ocr-ingame-card pris">
+                  <div class="ocr-ig-tier">棱彩海克斯</div>
+                  <div class="ocr-ig-name">踢踏舞</div>
+                  <div class="ocr-ig-desc">移动与普攻提供移速叠加，适合持续拉扯</div>
+                </div>
               </div>
             </div>
           </div>
           <div class="bento-pills">
             <span class="b-pill">原生 OCR</span>
             <span class="b-pill">选完 0.06s 秒隐</span>
-            <span class="b-pill">思考猫猫贴纸</span>
+            <span class="b-pill">首选猫猫贴纸</span>
           </div>
         </div>
 
@@ -866,32 +905,8 @@
             <div class="bento-kicker">局内出装指南</div>
             <h3>按住 Tab，同步弹出高清穿透出装窗</h3>
             <p>100% 物理鼠标穿透、绝不误触。同步显示棱彩 / 黄金 / 白银 TOP 6 海克斯、有序三件套与主流后续装，并自动追踪已选海克斯推荐质变装。</p>
-            <div class="hud-preview">
-              <div class="hud-p-head">
-                <span style="font-weight:800;font-size:12px;color:#fff">⚡ 琪亚娜 · AramHex 大数据</span>
-                <span class="hud-p-tag">按住 Tab 显隐 · Alt+Z 固定</span>
-              </div>
-              <div class="hud-p-sec">
-                <div class="hud-p-st"><span>⚡ 已选海克斯联动出装</span><span style="color:#94a3b8;font-weight:500">自动追踪</span></div>
-                <div class="hud-p-row" style="background:rgba(168,85,247,0.16);border-color:rgba(192,132,252,0.4)">
-                  <span>升级：收集者 <b style="color:#fbbf24">升级必出</b></span>
-                  <span style="color:#e9d5ff">收集者 / 无尽 / 多米尼克</span>
-                </div>
-              </div>
-              <div class="hud-p-sec">
-                <div class="hud-p-st" style="color:#7dd3fc"><span>✨ 优先海克斯推荐</span><span style="color:#94a3b8;font-weight:500">按品阶 TOP 6</span></div>
-                <div class="hud-p-chips">
-                  <span class="hud-p-chip pris">棱彩 · 回归基本功</span>
-                  <span class="hud-p-chip pris">棱彩 · 超负荷</span>
-                  <span class="hud-p-chip gold">黄金 · 命运之武器</span>
-                  <span class="hud-p-chip gold">黄金 · 狂徒豪气</span>
-                </div>
-              </div>
-              <div class="hud-p-sec">
-                <div class="hud-p-st" style="color:#34d399"><span>🛡️ 三件套出装顺序</span><span style="color:#94a3b8;font-weight:500">核心传说装</span></div>
-                <div class="hud-p-row"><span>1 狂妄 → 2 电震涡流剑 → 3 无穷饥渴</span><span style="color:#34d399;font-weight:800">58.4%</span></div>
-                <div class="hud-p-row sub"><span>死亡之舞 / 赛瑞尔达 / 多米尼克</span><span style="color:#94a3b8">后续可选</span></div>
-              </div>
+            <div class="bento-media" style="margin-top:16px">
+              <img src="shots/bento_hud_real.png" alt="局内按住 Tab 穿透出装窗真实渲染图" />
             </div>
           </div>
           <div class="bento-pills">
