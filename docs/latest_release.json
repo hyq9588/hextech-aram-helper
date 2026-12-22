@@ -1,11 +1,11 @@
 {
-  "tag_name": "v1.1.1",
-  "version": "1.1.1",
-  "body": "海克斯大乱斗助手 v1.1.1 实用便利大更新：\n- 新增「自动接受对局」（支持 0/2/3/5 秒缓冲倒计时，顶部横幅可随时一键「直接拒绝本次匹配」，也兼容游戏内手动拒绝）\n- 新增「结算自动点赞」（兼容新版国服荣誉系统，自动为本局表现最佳队友点赞）\n- 新增「关闭按钮行为设置」（可自由选择点右上角 ✕ 缩回右下角托盘或直接完全退出）\n- 新增「重置配置与缓存」与「彻底卸载软件（0 残留）」（带防误触确认弹窗与 3 秒冷静倒计时，卸载不留任何配置、日志与缓存残留）",
-  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.1",
-  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.1.exe",
-  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.1.zip",
-  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.1.exe",
-  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.1.zip",
-  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.1/HextechAramHelper_Setup_v1.1.1.exe"
+  "tag_name": "v1.1.2",
+  "version": "1.1.2",
+  "body": "海克斯大乱斗助手 v1.1.2 重要热修复：\n- 修复软件内「检查软件更新」与一键自动升级因缺少 native-tls 连接器导致提示「无法连接更新服务器」的问题（现已支持直连与系统代理自动切换，0.2 秒秒连腾讯云 EdgeOne 域名）\n- 修复 CommunityDragon 备用图标接口 HTTPS 连接问题\n- 包含 v1.1.1 全部新功能（自动接受可一键拒绝、结算自动点赞、关闭缩托盘/直接退出、0 残留彻底卸载、Akari 玩家主页、SGP 穿透隐藏、5 档马牌与 0.1 秒备战席秒弹）",
+  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.2",
+  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.2.exe",
+  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.2.zip",
+  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.2.exe",
+  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.2.zip",
+  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.2/HextechAramHelper_Setup_v1.1.2.exe"
 }
