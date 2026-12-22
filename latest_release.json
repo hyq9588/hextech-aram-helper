@@ -1,11 +1,11 @@
 {
-  "tag_name": "v1.1.2",
-  "version": "1.1.2",
-  "body": "海克斯大乱斗助手 v1.1.2 重要热修复：\n- 修复软件内「检查软件更新」与一键自动升级因缺少 native-tls 连接器导致提示「无法连接更新服务器」的问题（现已支持直连与系统代理自动切换，0.2 秒秒连腾讯云 EdgeOne 域名）\n- 修复 CommunityDragon 备用图标接口 HTTPS 连接问题\n- 包含 v1.1.1 全部新功能（自动接受可一键拒绝、结算自动点赞、关闭缩托盘/直接退出、0 残留彻底卸载、Akari 玩家主页、SGP 穿透隐藏、5 档马牌与 0.1 秒备战席秒弹）",
-  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.2",
-  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.2.exe",
-  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.2.zip",
-  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.2.exe",
-  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.2.zip",
-  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.2/HextechAramHelper_Setup_v1.1.2.exe"
+  "tag_name": "v1.1.3",
+  "version": "1.1.3",
+  "body": "海克斯大乱斗助手 v1.1.3 优化更新：\n- 修复海克斯大乱斗 3 选 1 初期偶发因客户端可用英雄列表不全，导致备战席快选栏误判「未拥有」而灰掉不可点的问题\n- 改用 all-grid-champions 全量接口识别已拥有/周免/大乱斗免费池英雄，并移除备战席快选按钮的误锁禁用状态，所有备战席英雄随时可左键点击换取",
+  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.3",
+  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.3.exe",
+  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.3.zip",
+  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.3.exe",
+  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.3.zip",
+  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.3/HextechAramHelper_Setup_v1.1.3.exe"
 }
