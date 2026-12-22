@@ -484,8 +484,13 @@
       line-height: 1.65;
       color: var(--text-sub);
     }
+    .bento-card > div:first-child {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
     .bento-media {
-      margin-top: 22px;
+      margin-top: 18px;
       border-radius: 16px;
       overflow: hidden;
       border: 1px solid var(--border);
@@ -494,7 +499,7 @@
     }
     .bento-card.dark .bento-media {
       border-color: rgba(255,255,255,0.12);
-      background: #111215;
+      background: #0d1322;
     }
     .bento-media img {
       display: block;
@@ -502,8 +507,9 @@
       height: auto;
     }
     .bento-ocr-demo {
-      margin-top: 20px;
-      padding: 22px 16px 16px;
+      margin-top: 18px;
+      flex: 1;
+      padding: 26px 18px 20px;
       border-radius: 16px;
       background: radial-gradient(ellipse at 50% 0%, rgba(56,189,248,0.14), transparent 70%), linear-gradient(155deg, #0d1322, #161e31);
       border: 1px solid rgba(56,189,248,0.22);
@@ -511,6 +517,7 @@
       grid-template-columns: repeat(3, 1fr);
       gap: 12px;
       color: #fff;
+      align-items: stretch;
     }
     .ocr-col { display: flex; flex-direction: column; gap: 8px; }
     .ocr-badge {
@@ -906,7 +913,7 @@
             <h3>按住 Tab，同步弹出高清穿透出装窗</h3>
             <p>100% 物理鼠标穿透、绝不误触。同步显示棱彩 / 黄金 / 白银 TOP 6 海克斯、有序三件套与主流后续装，并自动追踪已选海克斯推荐质变装。</p>
             <div class="bento-media" style="margin-top:16px">
-              <img src="shots/bento_hud_real.png" alt="局内按住 Tab 穿透出装窗真实渲染图" />
+              <img src="shots/bento_hud_real.png?v=2" alt="局内按住 Tab 穿透出装窗真实渲染图" />
             </div>
           </div>
           <div class="bento-pills">
@@ -921,7 +928,7 @@
             <h3>穿透「生涯隐藏」的 Akari 级完整主页</h3>
             <p>打通真 SGP 跨区战绩通道，全站穿透国服生涯隐藏。提供双排位卡片、英雄熟练度、最近队友与对手、7 维雷达图与 5 档防混子马牌（严格过滤人机）。</p>
             <div class="bento-media">
-              <img src="shots/bento_profile.jpg" alt="Akari 风格完整玩家主页实拍" />
+              <img src="shots/bento_profile.jpg?v=2" alt="Akari 风格完整玩家主页实拍" />
             </div>
           </div>
           <div class="bento-pills">
