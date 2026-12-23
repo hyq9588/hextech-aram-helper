@@ -28,9 +28,9 @@
     "alternateName": "Hextech ARAM Helper",
     "operatingSystem": "Windows 10, Windows 11",
     "applicationCategory": "GameApplication",
-    "softwareVersion": "1.1.5",
+    "softwareVersion": "1.1.6",
     "url": "https://hextech-aram.top/",
-    "downloadUrl": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.5.exe",
+    "downloadUrl": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.6.exe",
     "description": "专为国服《英雄联盟》海克斯大乱斗打造的 Rust 原生轻量桌面助手：全自动海克斯三选一识别、Tab 穿透出装窗、SGP 跨区战绩查分与 0.1 秒备战席快选（免登录、零内存读写）。",
     "offers": {
       "@type": "Offer",
@@ -804,7 +804,7 @@
         <a href="#perf">极致轻量</a>
         <a href="#faq">常见问题</a>
         <a href="https://github.com/hyq9588/hextech-aram-helper/issues" target="_blank">反馈建议</a>
-        <a href="./dl/HextechAramHelper_Setup_v1.1.5.exe" class="nav-cta">免费下载</a>
+        <a href="./dl/HextechAramHelper_Setup_v1.1.6.exe" class="nav-cta">免费下载</a>
       </div>
     </div>
   </nav>
@@ -813,7 +813,7 @@
     <div class="container">
       <div class="eyebrow" id="ver-pill">
         <span class="eyebrow-dot"></span>
-        <span>最新版本 v1.1.5 · Windows 10 / 11 (64位) · 永久免费</span>
+        <span>最新版本 v1.1.6 · Windows 10 / 11 (64位) · 永久免费</span>
       </div>
       <h1>海克斯大乱斗助手</h1>
       <div class="hero-sub">轻若无物，强到离谱。</div>
@@ -821,10 +821,10 @@
         以 Rust 原生构筑的国服专属客户端。零内存读写、零注入、免登录。集全自动海克斯识别、Tab 穿透出装指南、穿透生涯隐藏的 Akari 级主页于一身。
       </p>
       <div class="cta-row">
-        <a id="btn-dl-setup" class="btn-apple-primary" href="./dl/HextechAramHelper_Setup_v1.1.5.exe" download>
-          下载安装版 (<span id="setup-ver">v1.1.5</span>)
+        <a id="btn-dl-setup" class="btn-apple-primary" href="./dl/HextechAramHelper_Setup_v1.1.6.exe" download>
+          下载安装版 (<span id="setup-ver">v1.1.6</span>)
         </a>
-        <a id="btn-dl-zip" class="btn-apple-secondary" href="./dl/HextechAramHelper_Portable_v1.1.5.zip" download>
+        <a id="btn-dl-zip" class="btn-apple-secondary" href="./dl/HextechAramHelper_Portable_v1.1.6.zip" download>
           绿色免安装版 ›
         </a>
       </div>
@@ -1044,7 +1044,7 @@
       <h2>准备好拿下每一局海克斯大乱斗了吗？</h2>
       <p>永久免费、免登录、零广告，3 秒下载即刻开玩。</p>
       <div class="cta-row">
-        <a class="btn-apple-primary" href="./dl/HextechAramHelper_Setup_v1.1.5.exe" download>立即免费下载 (v1.1.5)</a>
+        <a class="btn-apple-primary" href="./dl/HextechAramHelper_Setup_v1.1.6.exe" download>立即免费下载 (v1.1.6)</a>
       </div>
     </div>
   </section>
@@ -1106,7 +1106,7 @@
         const res = await fetch("./latest_release.json?t=" + Date.now());
         if (!res.ok) return;
         const j = await res.json();
-        const ver = j.tag_name || (j.version ? "v" + j.version : "v1.1.5");
+        const ver = j.tag_name || (j.version ? "v" + j.version : "v1.1.6");
         const pill = document.getElementById("ver-pill");
         if (pill) pill.innerHTML = `<span class="eyebrow-dot"></span><span>最新版本 ${ver} · Windows 10 / 11 (64位) · 永久免费</span>`;
         const sv = document.getElementById("setup-ver");

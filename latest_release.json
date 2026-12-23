@@ -1,11 +1,11 @@
 {
-  "tag_name": "v1.1.5",
-  "version": "1.1.5",
-  "body": "海克斯大乱斗助手 v1.1.5 安全与体验更新：\n- 修复选人备战席快选栏偶发提示「已换到手」但实际未抢到英雄的问题：发包后新增纯只读二次校验，确认当前英雄真正切换成功才提示「已换到手」，失败则如实提示真实原因（已被队友抢走 / 请先选完初始英雄 / 冷却中或未拥有）\n- 全面强化防风控降风险保护：严格「点 1 次只发 1 次请求」绝不自动重试刷包，新增 1 秒防连点冷却、未选完初始英雄本地拦截与软件内降风险使用说明\n- 手动抢备战席操作同步写入实时运行日志，方便随时排查",
-  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.5",
-  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.5.exe",
-  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.5.zip",
-  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.5.exe",
-  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.5.zip",
-  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.5/HextechAramHelper_Setup_v1.1.5.exe"
+  "tag_name": "v1.1.6",
+  "version": "1.1.6",
+  "body": "海克斯大乱斗助手 v1.1.6 优化更新：\n- 修复局内后期选择「属性锻造器（锻体）」三选一碎片（如力量碎片、坚不可摧碎片等）时误触发海克斯推荐弹窗的问题，新增标题与描述双层过滤，识别到锻体界面整屏自动跳过\n- 在「关于与支持」顶部及「数据与分段」更新卡片中新增官方下载页（hextech-aram.top）直达按钮、一键复制官网分享链接及蓝奏云备用盘入口（自动复制提取码 666），方便随时分享给开黑好友",
+  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.6",
+  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.6.exe",
+  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.6.zip",
+  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.6.exe",
+  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.6.zip",
+  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.6/HextechAramHelper_Setup_v1.1.6.exe"
 }
