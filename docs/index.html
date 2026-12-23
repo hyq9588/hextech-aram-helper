@@ -1115,6 +1115,26 @@
         if (j.direct_zip_url) document.getElementById("btn-dl-zip").href = j.direct_zip_url;
       } catch (_) {}
     })();
+
+    // 纯下载点击计数（页面加载不发任何请求，不追踪访客）
+    document.addEventListener("click", function(e) {
+      const a = e.target && e.target.closest ? e.target.closest("a") : null;
+      if (!a) return;
+      const href = a.getAttribute("href") || "";
+      let type = "";
+      if (href.includes("HextechAramHelper_Setup_")) type = "setup";
+      else if (href.includes("HextechAramHelper_Portable_")) type = "portable";
+      else if (href.includes("lanzouq.com")) type = "lanzou";
+      if (!type) return;
+      const url = "/api/dl-count?type=" + type;
+      try {
+        if (navigator.sendBeacon) {
+          navigator.sendBeacon(url);
+        } else {
+          fetch(url, { method: "POST", keepalive: true }).catch(() => {});
+        }
+      } catch (_) {}
+    });
   </script>
 </body>
 </html>
