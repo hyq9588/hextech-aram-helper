@@ -1,11 +1,11 @@
 {
-  "tag_name": "v1.1.4",
-  "version": "1.1.4",
-  "body": "海克斯大乱斗助手 v1.1.4 优化更新：\n- 修复海克斯三选一/四选一界面中，点击卡片底部「刷新」按钮或选卡途中按 Tab 时，误将未选择的海克斯提前记入「本局已选海克斯」的问题\n- 收紧选卡鼠标点击识别区严格避开刷新按钮，按 Tab 仅临时隐藏徽章、确认选卡关闭后再记录，并在刷新换卡时自动清空点击缓存",
-  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.4",
-  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.4.exe",
-  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.4.zip",
-  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.4.exe",
-  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.4.zip",
-  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.4/HextechAramHelper_Setup_v1.1.4.exe"
+  "tag_name": "v1.1.5",
+  "version": "1.1.5",
+  "body": "海克斯大乱斗助手 v1.1.5 安全与体验更新：\n- 修复选人备战席快选栏偶发提示「已换到手」但实际未抢到英雄的问题：发包后新增纯只读二次校验，确认当前英雄真正切换成功才提示「已换到手」，失败则如实提示真实原因（已被队友抢走 / 请先选完初始英雄 / 冷却中或未拥有）\n- 全面强化防风控降风险保护：严格「点 1 次只发 1 次请求」绝不自动重试刷包，新增 1 秒防连点冷却、未选完初始英雄本地拦截与软件内降风险使用说明\n- 手动抢备战席操作同步写入实时运行日志，方便随时排查",
+  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.5",
+  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.5.exe",
+  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.5.zip",
+  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.5.exe",
+  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.5.zip",
+  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.5/HextechAramHelper_Setup_v1.1.5.exe"
 }
