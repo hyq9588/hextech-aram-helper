@@ -1,11 +1,11 @@
 {
-  "tag_name": "v1.1.7",
-  "version": "1.1.7",
-  "body": "海克斯大乱斗助手 v1.1.7 重磅体验与视觉升级：\n- 全新极简视觉风格：侧边栏全换单色线性 SVG 图标、顶部状态栏与关于页降噪、卡片底边等高对齐、多人开黑小队（小队A~D含自己）统一框色\n- 进房间即显战绩：进入组队房间自动展示成员战绩并随好友进出刷新；卡片列表与连胜/连败同步严格过滤自定义与秒退重开局\n- 全新选人右侧磁吸快选小窗：并排贴靠客户端右侧（零重叠不闪烁、30fps 磁吸跟随），无需切回主窗口即可点头像秒换；抢英雄开关移至「海克斯助手」最顶部并恢复零卡顿手感\n- 局内出装窗升级：不再绑定 Tab（不挡敌方海克斯），进入泉水后自动展示 35 秒收起；默认快捷键改为 Ctrl+Z（避开英伟达 Alt+Z 冲突），支持 6 档自定义且选海克斯界面也可随时开关",
-  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.7",
-  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.7.exe",
-  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.7.zip",
-  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.7.exe",
-  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.7.zip",
-  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.7/HextechAramHelper_Setup_v1.1.7.exe"
+  "tag_name": "v1.1.8",
+  "version": "1.1.8",
+  "body": "海克斯大乱斗助手 v1.1.8 修复更新：\n- 修复多人同房间开黑（如五黑）进入对局后漏认好友导致显示为四黑的问题：组队/匹配/选人阶段实时缓存房间成员名单（并兜底读取 /lol-lobby/v2/lobby/members），进入对局后即便客户端清空房间接口也能 100% 识别五黑并统一全队框色与小队标签\n- 退出大厅或新开房间时自动清空/覆盖旧房间缓存，单排绝不误判",
+  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.8",
+  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.8.exe",
+  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.8.zip",
+  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.8.exe",
+  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.8.zip",
+  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.8/HextechAramHelper_Setup_v1.1.8.exe"
 }
