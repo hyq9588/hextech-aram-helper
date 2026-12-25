@@ -1,11 +1,11 @@
 {
-  "tag_name": "v1.1.6",
-  "version": "1.1.6",
-  "body": "海克斯大乱斗助手 v1.1.6 优化更新：\n- 修复局内后期选择「属性锻造器（锻体）」三选一碎片（如力量碎片、坚不可摧碎片等）时误触发海克斯推荐弹窗的问题，新增标题与描述双层过滤，识别到锻体界面整屏自动跳过\n- 在「关于与支持」顶部及「数据与分段」更新卡片中新增官方下载页（hextech-aram.top）直达按钮、一键复制官网分享链接及蓝奏云备用盘入口（自动复制提取码 666），方便随时分享给开黑好友",
-  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.6",
-  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.6.exe",
-  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.6.zip",
-  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.6.exe",
-  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.6.zip",
-  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.6/HextechAramHelper_Setup_v1.1.6.exe"
+  "tag_name": "v1.1.7",
+  "version": "1.1.7",
+  "body": "海克斯大乱斗助手 v1.1.7 重磅体验与视觉升级：\n- 全新极简视觉风格：侧边栏全换单色线性 SVG 图标、顶部状态栏与关于页降噪、卡片底边等高对齐、多人开黑小队（小队A~D含自己）统一框色\n- 进房间即显战绩：进入组队房间自动展示成员战绩并随好友进出刷新；卡片列表与连胜/连败同步严格过滤自定义与秒退重开局\n- 全新选人右侧磁吸快选小窗：并排贴靠客户端右侧（零重叠不闪烁、30fps 磁吸跟随），无需切回主窗口即可点头像秒换；抢英雄开关移至「海克斯助手」最顶部并恢复零卡顿手感\n- 局内出装窗升级：不再绑定 Tab（不挡敌方海克斯），进入泉水后自动展示 35 秒收起；默认快捷键改为 Ctrl+Z（避开英伟达 Alt+Z 冲突），支持 6 档自定义且选海克斯界面也可随时开关",
+  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.7",
+  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.7.exe",
+  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.7.zip",
+  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.7.exe",
+  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.7.zip",
+  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.7/HextechAramHelper_Setup_v1.1.7.exe"
 }
