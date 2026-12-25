@@ -1,11 +1,11 @@
 {
-  "tag_name": "v1.1.8",
-  "version": "1.1.8",
-  "body": "海克斯大乱斗助手 v1.1.8 修复更新：\n- 修复多人同房间开黑（如五黑）进入对局后漏认好友导致显示为四黑的问题：组队/匹配/选人阶段实时缓存房间成员名单（并兜底读取 /lol-lobby/v2/lobby/members），进入对局后即便客户端清空房间接口也能 100% 识别五黑并统一全队框色与小队标签\n- 退出大厅或新开房间时自动清空/覆盖旧房间缓存，单排绝不误判",
-  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.8",
-  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.8.exe",
-  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.8.zip",
-  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.8.exe",
-  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.8.zip",
-  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.8/HextechAramHelper_Setup_v1.1.8.exe"
+  "tag_name": "v1.1.9",
+  "version": "1.1.9",
+  "body": "海克斯大乱斗助手 v1.1.9 稳定性与开黑识别修复：\n- 修复进对局时偶发“蓝红两队出现同一批人（红队卡在上一局队伍）”的问题：自动比对本局选人英雄剔除客户端残留侧，立即通过三路补查拉回真正的 5 名对手\n- 修复多人同房间开黑（如五黑）进入对局后漏认好友显示为四黑的问题：实时缓存房间成员名单，进入对局后 100% 识别五黑并统一全队框色与小队标签",
+  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.9",
+  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.9.exe",
+  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.9.zip",
+  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.9.exe",
+  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.9.zip",
+  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.9/HextechAramHelper_Setup_v1.1.9.exe"
 }
