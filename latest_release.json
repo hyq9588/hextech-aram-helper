@@ -1,11 +1,11 @@
 {
-  "tag_name": "v1.1.9",
-  "version": "1.1.9",
-  "body": "海克斯大乱斗助手 v1.1.9 稳定性与开黑识别修复：\n- 修复进对局时偶发“蓝红两队出现同一批人（红队卡在上一局队伍）”的问题：自动比对本局选人英雄剔除客户端残留侧，立即通过三路补查拉回真正的 5 名对手\n- 修复多人同房间开黑（如五黑）进入对局后漏认好友显示为四黑的问题：实时缓存房间成员名单，进入对局后 100% 识别五黑并统一全队框色与小队标签",
-  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.9",
-  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.9.exe",
-  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.9.zip",
-  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.9.exe",
-  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.9.zip",
-  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.9/HextechAramHelper_Setup_v1.1.9.exe"
+  "tag_name": "v1.1.10",
+  "version": "1.1.10",
+  "body": "海克斯大乱斗助手 v1.1.10 识别精准度与稳定性修复：\n- 修复新海克斯「尊我为王」被误识别为「质变：棱彩阶」的问题：补充 1337 尊我为王词条，并加强描述兜底防短句误撞规则，防止未来新海克斯被短描述海克斯误抢\n- 修复「快步」等 2 字短标题海克斯偶尔漏出徽章的问题：补全词库中全部 4 个空描述条目（快步/高压锅/威能之追求/急速之追求，现已 0 空描述），并将刷新动画漏卡自动补全增至 6 次\n- 修复加载瞬间客户端短暂超时导致已拉取的 10 人实时战绩意外变空白的问题",
+  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.10",
+  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.10.exe",
+  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.10.zip",
+  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.10.exe",
+  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.10.zip",
+  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.10/HextechAramHelper_Setup_v1.1.10.exe"
 }
