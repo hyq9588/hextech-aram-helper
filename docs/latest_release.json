@@ -1,11 +1,11 @@
 {
-  "tag_name": "v1.1.11",
-  "version": "1.1.11",
-  "body": "海克斯大乱斗助手 v1.1.11 全服隐藏分引擎与界面精简更新：\n- 接入全服 OpenSkill 5v5 海克斯大乱斗隐藏分引擎：拉取对局时后台静默汇总有效 10 人海斗对局，全服玩家数据越攒越准；高置信度玩家直接展示全服海斗分与上局加减分，未收录或断网自动无感回退本地估算\n- 精简「实时对局」界面：移除顶部占高度的已选海克斯联动横栏，蓝红两队 10 张卡片完整铺满视野更清爽（局内自动联动出装继续在后台正常工作）",
-  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.11",
-  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.11.exe",
-  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.11.zip",
-  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.11.exe",
-  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.11.zip",
-  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.11/HextechAramHelper_Setup_v1.1.11.exe"
+  "tag_name": "v1.1.12",
+  "version": "1.1.12",
+  "body": "海克斯大乱斗助手 v1.1.12 全服隐藏分升级：\n- 「战绩查分」页正式接入全服海斗隐藏分引擎（对手同局匹配图谱扩散 + 阵容英雄强度剥离 + 温和 MVP/SVP 微调 + 正态分位段位对齐），直接展示全服海斗隐藏分、全服前 X.X% 排名、收录场次、上局加减分与本地参考分对照\n- 同步扩充全服图谱锚点与大厅空闲极低频安全补采（仅在非对局空闲时 25 秒/次只读公开战绩，零封号风险、零帧率影响），全服隐藏分越用越准",
+  "html_url": "https://github.com/hyq9588/hextech-aram-helper/releases/tag/v1.1.12",
+  "download_url": "https://hextech-aram.top/dl/HextechAramHelper_Setup_v1.1.12.exe",
+  "zip_url": "https://hextech-aram.top/dl/HextechAramHelper_Portable_v1.1.12.zip",
+  "direct_setup_url": "./dl/HextechAramHelper_Setup_v1.1.12.exe",
+  "direct_zip_url": "./dl/HextechAramHelper_Portable_v1.1.12.zip",
+  "github_setup_url": "https://github.com/hyq9588/hextech-aram-helper/releases/download/v1.1.12/HextechAramHelper_Setup_v1.1.12.exe"
 }
